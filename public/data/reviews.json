@@ -1,0 +1,31 @@
+{
+  "source": "sample",
+  "status": "blocked",
+  "fetchedAt": "2026-12-08T16:45:00Z",
+  "warning": "Booking.com gates full review lists behind JS checks. Showing sample reviews with public listing baselines.",
+  "properties": [
+    { "id": "olympic-paddington", "name": "Olympic Hotel Paddington", "url": "https://booking.com", "bookingScore": 6.4, "bookingReviewCount": 133 },
+    { "id": "potts-point", "name": "Potts Point", "url": "https://booking.com", "bookingScore": 6.2, "bookingReviewCount": 2386 },
+    { "id": "central-sydney", "name": "Central Sydney", "url": "https://booking.com", "bookingScore": 6.6, "bookingReviewCount": 2445 },
+    { "id": "darling-harbour", "name": "Darling Harbour", "url": "https://booking.com", "bookingScore": 6.6, "bookingReviewCount": 4305 }
+  ],
+  "reviews": [
+    { "id": "op-1", "propertyId": "olympic-paddington", "rating": 8.0, "date": "2026-12-08", "reviewer": "Liam", "roomType": "Standard Double", "liked": "Easy walk to stadium and fast wifi.", "disliked": "Bathroom felt dated." },
+    { "id": "op-2", "propertyId": "olympic-paddington", "rating": 5.0, "date": "2026-12-07", "reviewer": "Hannah", "roomType": "Superior Double", "liked": "Great location.", "disliked": "Dirty shower drain and damp smell." },
+    { "id": "op-3", "propertyId": "olympic-paddington", "rating": 4.5, "date": "2026-12-04", "reviewer": "Chloe", "roomType": "Standard Double", "liked": "Reception replied fast.", "disliked": "Dust under bed and stained carpet." },
+    { "id": "op-4", "propertyId": "olympic-paddington", "rating": 6.0, "date": "2026-11-30", "reviewer": "Ben", "roomType": "Superior Double", "liked": "Close to bus stop.", "disliked": "Small fridge rattled all night." },
+    { "id": "op-5", "propertyId": "olympic-paddington", "rating": 7.5, "date": "2026-11-27", "reviewer": "Mei", "roomType": "Standard Double", "liked": "Friendly staff and solid wifi.", "disliked": "Worn paint in hallway." },
+    { "id": "pp-1", "propertyId": "potts-point", "rating": 4.0, "date": "2026-12-08", "reviewer": "Lucas", "roomType": "6-Bed Mixed Pod", "liked": "Near station.", "disliked": "Shared bathroom was dirty and smelled bad." },
+    { "id": "pp-2", "propertyId": "potts-point", "rating": 5.5, "date": "2026-12-06", "reviewer": "Sofia", "roomType": "4-Bed Mixed Pod", "liked": "Good value.", "disliked": "No lift, stairs only, $10 towel fee." },
+    { "id": "pp-3", "propertyId": "potts-point", "rating": 5.0, "date": "2026-12-03", "reviewer": "Grace", "roomType": "6-Bed Female Pod", "liked": "Great area.", "disliked": "Door code failed at check-in and waited 20 mins." },
+    { "id": "pp-4", "propertyId": "potts-point", "rating": 6.5, "date": "2026-11-29", "reviewer": "Tom", "roomType": "6-Bed Mixed Pod", "liked": "Cheap stay.", "disliked": "Loud doors slamming after midnight." },
+    { "id": "cs-1", "propertyId": "central-sydney", "rating": 8.5, "date": "2026-12-08", "reviewer": "Daniel", "roomType": "4-Bed Mixed Pod", "liked": "5 mins to Central Station and fast wifi.", "disliked": "No elevator." },
+    { "id": "cs-2", "propertyId": "central-sydney", "rating": 5.0, "date": "2026-12-04", "reviewer": "Sam", "roomType": "8-Bed Mixed Pod", "liked": "Easy walk to trains.", "disliked": "Aircon felt weak and room was hot." },
+    { "id": "cs-3", "propertyId": "central-sydney", "rating": 8.0, "date": "2026-12-03", "reviewer": "Yuki", "roomType": "Private Double", "liked": "Smooth check-in instructions.", "disliked": "Thin walls, hallway noise." },
+    { "id": "cs-4", "propertyId": "central-sydney", "rating": 6.0, "date": "2026-11-30", "reviewer": "Omar", "roomType": "6-Bed Mixed Pod", "liked": "Fair price.", "disliked": "Shower pressure was low." },
+    { "id": "dh-1", "propertyId": "darling-harbour", "rating": 8.5, "date": "2026-12-07", "reviewer": "Mateo", "roomType": "6-Bed Mixed Pod", "liked": "Great walk to Darling Harbour.", "disliked": "Stairs only." },
+    { "id": "dh-2", "propertyId": "darling-harbour", "rating": 5.5, "date": "2026-12-06", "reviewer": "Zoe", "roomType": "Female Pod", "liked": "Good budget option.", "disliked": "Bathroom floor stayed wet and dirty." },
+    { "id": "dh-3", "propertyId": "darling-harbour", "rating": 4.5, "date": "2026-12-04", "reviewer": "Jack", "roomType": "8-Bed Mixed Pod", "liked": "Central spot.", "disliked": "Rude check-in reply when key code failed." },
+    { "id": "dh-4", "propertyId": "darling-harbour", "rating": 6.5, "date": "2026-11-29", "reviewer": "Ethan", "roomType": "6-Bed Mixed Pod", "liked": "Good value.", "disliked": "Mattress felt worn out." }
+  ]
+}
